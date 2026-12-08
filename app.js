@@ -252,8 +252,8 @@ function initMap(narrativeKey) {
   if (lmmlMap === null) {
     lmmlMap = L.map("map-canvas", { zoomControl: false }).setView([37.3891, -5.9845], 11);
     L.control.zoom({ position: "bottomright" }).addTo(lmmlMap);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &middot; CARTO"
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri"
     }).addTo(lmmlMap);
   } 
   
